@@ -101,9 +101,7 @@ with JMRI plugin development experience. Effort: large; requires JMRI internals
 knowledge.
 
 ---
-p[
-    -
-]
+
 ## Agent config — plaintext credentials
 `mavsphere-layout-agent` and `mavsphere-mav-agent` currently store backend
 credentials as a username and password in `config.json`. The planned improvement
